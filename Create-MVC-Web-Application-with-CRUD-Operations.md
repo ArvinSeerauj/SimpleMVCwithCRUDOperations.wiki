@@ -387,7 +387,7 @@ The CreateUpdate view will enable us to create or update a customer. Open _Custo
 
 4. As you can observe that we have two CreateUpdate action methods, one for HttpGet and another for HttpPost.The HttpGet CreateUpdate action method will fetch the customer data and populates the fields. Once the user clicks on Save button after updating the record, a Post request will be generated which is handled by HttpPost create or update action method. Once successfully created or updated, it will redirect to Index View.
 
-**Delete** https://github.com/ArvinSeerauj/SimpleMVCWithCRUDOperations/wiki/Delete
+**Delete**
 1. Delete view will help us to remove customer data. To handle the business logic of the Delete view, open CustomerController.cs and add the following code.
 
 > [HttpGet]   
