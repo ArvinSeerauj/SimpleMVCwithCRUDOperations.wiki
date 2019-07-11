@@ -1,1 +1,1 @@
-[Back Home](https://github.com/ArvinSeerauj/SimpleMVCWithCRUDOperations/wiki)
+[Back](https://github.com/ArvinSeerauj/SimpleMVCWithCRUDOperations/wiki)
